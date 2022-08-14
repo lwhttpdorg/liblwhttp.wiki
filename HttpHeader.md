@@ -32,7 +32,7 @@ enum class HttpMethod
 	DELETE
 };
 ```
-4. HttpHeader
+## 4. HttpHeader
 ```c++
 //序列化，序列化为字符串
 std::string serialize() const;
