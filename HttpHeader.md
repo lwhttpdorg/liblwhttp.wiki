@@ -1,4 +1,5 @@
 ## 1. HttpVersion
+HTTP版本，分别是HTTP1.0、HTTP1.1、HTTP2
 ```c++
 enum class HttpVersion
 {
@@ -8,6 +9,7 @@ enum class HttpVersion
 };
 ```
 ## 2. Redirect
+重定向，分别是从不、总是、常规（除了HTTPS重定向到HTTP)
 ```c++
 enum class Redirect
 {
@@ -20,6 +22,7 @@ enum class Redirect
 };
 ```
 ## 3. HttpMethod
+HTTP请求方法，目前支持4种：GET, POST, PUT, DELETE
 ```c++
 enum class HttpMethod
 {
