@@ -32,3 +32,17 @@ enum class HttpMethod
 	DELETE
 };
 ```
+4. HttpHeader
+```c++
+//序列化，序列化为字符串
+std::string serialize() const;
+
+//反序列化，从字符串反序列化
+void deserialize(const std::string &str);
+
+//通过名称获取字段值，name不区分大小写
+std::string getField(const std::string &name) const;
+
+//设置字段值，name不区分大小写
+void setField(const std::string &name, const std::string &value);
+```
