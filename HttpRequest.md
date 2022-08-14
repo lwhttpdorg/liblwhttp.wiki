@@ -24,4 +24,14 @@ HttpRequestBuilder::Builder &version(HttpVersion version);
 
 HttpRequest build();
 ```
-## HttpRequest
+## 2. HttpBody
+HttpBody是一个抽象类，实际使用时需要使用HttpBodyImpl
+```c++
+const char json[] = R"({"id": 123, "value": "this is a string"})";
+HttpBody *body = new HttpBodyImpl(json, sizeof(json));
+```
+## 3. HttpRequest
+```c++
+URL url("https://www.youtube.com/");
+HttpRequest request = HttpRequestBuilder::newBuilder().url(url).GET().build();
+```
